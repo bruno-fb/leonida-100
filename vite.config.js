@@ -1,0 +1,1 @@
+File vite.config.js requires transfer from local artifact at /tmp/leonida-100/leonida-100/vite.config.js
