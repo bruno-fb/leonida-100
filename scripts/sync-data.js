@@ -1,0 +1,1 @@
+File scripts/sync-data.js requires transfer from local artifact at /tmp/leonida-100/leonida-100/scripts/sync-data.js
