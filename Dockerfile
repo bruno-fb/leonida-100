@@ -1,0 +1,1 @@
+File Dockerfile requires transfer from local artifact at /tmp/leonida-100/leonida-100/Dockerfile
