@@ -1,1 +1,4 @@
-File .gitignore requires transfer from local artifact at /tmp/leonida-100/leonida-100/.gitignore
+node_modules/
+dist/
+data/*.sqlite*
+.env

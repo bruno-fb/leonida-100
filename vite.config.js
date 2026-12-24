@@ -1,1 +1,2 @@
-File vite.config.js requires transfer from local artifact at /tmp/leonida-100/leonida-100/vite.config.js
+import { defineConfig } from "vite";
+export default defineConfig({ server: { host: "0.0.0.0", proxy: { "/api": "http://localhost:3001" } } });

@@ -1,1 +1,13 @@
-File docker-compose.yml requires transfer from local artifact at /tmp/leonida-100/leonida-100/docker-compose.yml
+services:
+  leonida:
+    build: .
+    container_name: leonida-100
+    ports:
+      - "${PORT:-3001}:3001"
+    environment:
+      PORT: 3001
+      DATA_DIR: /app/data
+      AUTO_SYNC: "${AUTO_SYNC:-true}"
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped

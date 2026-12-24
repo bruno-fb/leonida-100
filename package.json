@@ -1,1 +1,22 @@
-File package.json requires transfer from local artifact at /tmp/leonida-100/leonida-100/package.json
+{
+  "name": "leonida-100",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "sync:data": "node scripts/sync-data.js",
+    "sync:data:force": "node scripts/sync-data.js --force"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.21.2",
+    "leaflet": "^1.9.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^6.1.0"
+  },
+  "devDependencies": {}
+}
